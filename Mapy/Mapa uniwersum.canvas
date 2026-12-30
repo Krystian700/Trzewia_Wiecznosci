@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"root","type":"file","x":700,"y":-400,"width":430,"height":180,"file":"START.md"},
+		{"id":"myth","type":"file","x":0,"y":0,"width":430,"height":200,"file":"00_Mitologia/START - Mitologia.md"},
+		{"id":"stories","type":"file","x":700,"y":0,"width":430,"height":200,"file":"01_Opowiadania/To co nas łączy/START - Opowiadanie.md"},
+		{"id":"docs","type":"file","x":1400,"y":0,"width":430,"height":200,"file":"02_Dokumentacja/START - Dokumentacja.md"},
+		{"id":"k","type":"file","x":0,"y":320,"width":430,"height":190,"file":"00_Mitologia/Istoty/Krawiec.md"},
+		{"id":"rule","type":"file","x":0,"y":600,"width":430,"height":190,"file":"00_Mitologia/Prawa/Zespolenie.md"},
+		{"id":"chrono","type":"file","x":700,"y":320,"width":430,"height":190,"file":"01_Opowiadania/To co nas łączy/Chronologia 7 dni.md"},
+		{"id":"audit","type":"file","x":1400,"y":320,"width":430,"height":190,"file":"02_Dokumentacja/Rejestr decyzji.md"}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"root","toNode":"myth","toEnd":"arrow","fromSide":"bottom","toSide":"top"},
+		{"id":"e2","fromNode":"root","toNode":"stories","toEnd":"arrow","fromSide":"bottom","toSide":"top"},
+		{"id":"e3","fromNode":"root","toNode":"docs","toEnd":"arrow","fromSide":"bottom","toSide":"top"},
+		{"id":"e4","fromNode":"myth","toNode":"k","toEnd":"arrow","fromSide":"bottom","toSide":"top"},
+		{"id":"e5","fromNode":"k","toNode":"rule","toEnd":"arrow","fromSide":"bottom","toSide":"top"},
+		{"id":"e6","fromNode":"stories","toNode":"chrono","toEnd":"arrow","fromSide":"bottom","toSide":"top"},
+		{"id":"e7","fromNode":"docs","toNode":"audit","toEnd":"arrow","fromSide":"bottom","toSide":"top"}
+	]
+}

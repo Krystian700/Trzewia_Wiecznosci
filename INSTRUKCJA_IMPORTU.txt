@@ -1,0 +1,6 @@
+1. Rozpakuj archiwum.
+2. Skopiuj ZAWARTOSC folderu Trzewia_Wiecznosci_Obsidian do nowego sejfu Obsidian (zalecane).
+3. Otworz Mapy/Mapa uniwersum.canvas oraz 01_Opowiadania/To co nas laczy/Mapy/Chronologia i przejscia.canvas.
+4. Wszystkie odnosniki miedzy mitologia i opowiadaniami dzialaja w jednym sejfie.
+5. Jesli masz juz sejf z poprzednia mapa, zrob kopie i scal pliki ostroznie; nie nadpisuj w ciemno.
+6. Nazwa Trzewia Wiecznosci jest robocza.

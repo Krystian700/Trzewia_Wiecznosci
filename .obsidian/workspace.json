@@ -1,0 +1,220 @@
+{
+  "main": {
+    "id": "e5a0bdea1034b2c1",
+    "type": "split",
+    "children": [
+      {
+        "id": "84368bc5558f4cff",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "86ebd3d83ec349c2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02_Dokumentacja/agent_skills.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "agent_skills"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bd69204d9c9eaa5a",
+    "type": "split",
+    "children": [
+      {
+        "id": "38b158a7473feeaf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9c583cf1ea76faed",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Pliki"
+            }
+          },
+          {
+            "id": "ecd0305029fb392f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byRelevance"
+              },
+              "icon": "lucide-search",
+              "title": "Wyszukiwarka"
+            }
+          },
+          {
+            "id": "c813f65ff97714cb",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Ulubione"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ac9df6b77005ab94",
+    "type": "split",
+    "children": [
+      {
+        "id": "9c264683766fa409",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2e216db5037a4187",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Witaj.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Linki zwrotne"
+            }
+          },
+          {
+            "id": "ed02b286067d8e16",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Witaj.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Łącza wychodzące"
+            }
+          },
+          {
+            "id": "0cee08a090efebc8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tagi"
+            }
+          },
+          {
+            "id": "274be12ec3c7ceb9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Wszystkie atrybuty"
+            }
+          },
+          {
+            "id": "78e5577caa8e736c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Witaj.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Konspekt"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Otwórz okno szybkiego wyboru": false,
+      "graph:Otwórz podgląd grafu": false,
+      "canvas:Utwórz nową tablicę": false,
+      "daily-notes:Otwórz dzisiejszy dziennik": false,
+      "templates:Wstaw szablon": false,
+      "command-palette:Otwórz paletę poleceń": false,
+      "bases:Utwórz nową bazę danych": false
+    }
+  },
+  "active": "86ebd3d83ec349c2",
+  "lastOpenFiles": [
+    "02_Dokumentacja/szablon_raportu_zamkniecia.md",
+    "02_Dokumentacja/system_status.md",
+    "02_Dokumentacja/rejestr_decyzji_ai.md",
+    "02_Dokumentacja/README_AGENT.md",
+    "02_Dokumentacja/procedura_sesji_ai.md",
+    "02_Dokumentacja/manifest_dokumentow.md",
+    "02_Dokumentacja/dziennik_zmian_ai.md",
+    "02_Dokumentacja/agent_skills.md",
+    "01_Opowiadania/To co nas łączy/Sekwencje/S01.md",
+    "01_Opowiadania/To co nas łączy/Motywy/Motywy literackie.md",
+    "01_Opowiadania/To co nas łączy/Mapy/Chronologia i przejścia.canvas",
+    "01_Opowiadania/To co nas łączy/Bohaterowie/Daniel Fraser.md",
+    "01_Opowiadania/To co nas łączy/Bohaterowie/Bjørn Halvorsen.md",
+    "01_Opowiadania/To co nas łączy/Bohaterowie/Biolożka 1928.md",
+    "00_Mitologia/START - Mitologia.md",
+    "00_Mitologia/Szablony/Szablon istoty.md",
+    "00_Mitologia/Prawa/Zespolenie.md",
+    "00_Mitologia/Mity/Pochodzenie materiału - hipotezy.md",
+    "00_Mitologia/Istoty/Krawiec.md",
+    "Mapy/Mapa uniwersum.canvas",
+    "Mapa uniwersum.md",
+    "START.md",
+    "Witaj.md"
+  ]
+}
