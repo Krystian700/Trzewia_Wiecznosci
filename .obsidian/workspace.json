@@ -11,17 +11,10 @@
             "id": "86ebd3d83ec349c2",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "02_Dokumentacja/agent_skills.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "agent_skills"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Podgląd grafu"
             }
           }
         ]
@@ -44,7 +37,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false,
+                "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -193,6 +186,19 @@
   },
   "active": "86ebd3d83ec349c2",
   "lastOpenFiles": [
+    "01_Opowiadania/To co nas łączy/Bohaterowie/Bjørn Halvorsen.md",
+    "02_Dokumentacja/Agenci/agent_bjorn.md",
+    "01_Opowiadania/To co nas łączy/Redakcja/Wiedza Bjørna.md",
+    "01_Opowiadania/To co nas łączy/START - Opowiadanie.md",
+    "Bez nazwy.md",
+    "00_Mitologia/Istoty/Krawiec.md",
+    "00_Mitologia/START - Mitologia.md",
+    "START.md",
+    "Mapa uniwersum.md",
+    "01_Opowiadania/To co nas łączy/Sekwencje/S01.md",
+    "02_Dokumentacja/Kodeks stylistyczny Krystian.md",
+    "02_Dokumentacja/Agenci",
+    "02_Dokumentacja/agent_skills.md",
     "02_Dokumentacja/szablon_raportu_zamkniecia.md",
     "02_Dokumentacja/system_status.md",
     "02_Dokumentacja/rejestr_decyzji_ai.md",
@@ -200,21 +206,14 @@
     "02_Dokumentacja/procedura_sesji_ai.md",
     "02_Dokumentacja/manifest_dokumentow.md",
     "02_Dokumentacja/dziennik_zmian_ai.md",
-    "02_Dokumentacja/agent_skills.md",
-    "01_Opowiadania/To co nas łączy/Sekwencje/S01.md",
     "01_Opowiadania/To co nas łączy/Motywy/Motywy literackie.md",
     "01_Opowiadania/To co nas łączy/Mapy/Chronologia i przejścia.canvas",
     "01_Opowiadania/To co nas łączy/Bohaterowie/Daniel Fraser.md",
-    "01_Opowiadania/To co nas łączy/Bohaterowie/Bjørn Halvorsen.md",
     "01_Opowiadania/To co nas łączy/Bohaterowie/Biolożka 1928.md",
-    "00_Mitologia/START - Mitologia.md",
     "00_Mitologia/Szablony/Szablon istoty.md",
     "00_Mitologia/Prawa/Zespolenie.md",
     "00_Mitologia/Mity/Pochodzenie materiału - hipotezy.md",
-    "00_Mitologia/Istoty/Krawiec.md",
     "Mapy/Mapa uniwersum.canvas",
-    "Mapa uniwersum.md",
-    "START.md",
     "Witaj.md"
   ]
 }

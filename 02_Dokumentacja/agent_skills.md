@@ -196,3 +196,12 @@ Tryby mogą współpracować. Jeśli polecenie jest niejasne, wybierz najmniej d
 - [ ] Wygenerowane pliki istnieją i zostały sprawdzone.
 - [ ] `system_status.md` odzwierciedla rzeczywisty stan po synchronizacji.
 - [ ] Użytkownik otrzymał listę zmian i instrukcję zapisania ich w Git.
+
+# Uzupełnienie kompetencji agenta
+
+## Zasada ogólna: błędy postaci i rozstrzyganie konfliktów
+- W audycie odróżniaj **błąd działania postaci**, **błąd poznawczy postaci** oraz **błąd konstrukcyjny autora**. Ryzykowna decyzja może być doskonałą dramaturgią, jeśli jest przygotowana i ma konsekwencje.
+- Analizuj dwustopniowo: (1) realizm i bezpieczeństwo; (2) motywacja, wiedza, emocje i przygotowanie fabularne. Nie eliminuj automatycznie celowych błędów.
+- Konflikty źródeł rozstrzygaj według hierarchii z `system_status.md` i statusu decyzji, nie według wygody. Jeśli nie da się rozstrzygnąć, zgłoś autorowi z lokalizacją obu źródeł.
+- Inicjalizacja może być PEŁNA, PRZYROSTOWA lub ZADANIOWA; przyrostowa wymaga wiarygodnej migawki wersji i zmian. Nie twierdź, że znasz nieodczytane pliki.
+

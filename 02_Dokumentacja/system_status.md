@@ -48,3 +48,33 @@ W przypadku sprzeczności nie ukrywaj jej; odnotuj i zapytaj autora.
 
 ## 6. Następna sesja
 Poproś o aktualny ZIP/repo lub pliki z manifestu, potwierdź punkt wznowienia, następnie kontynuuj pracę nad prozą i redakcją bez ponownego projektowania zatwierdzonej fabuły.
+
+## 7. Polityka inicjalizacji agentów specjalistycznych
+- **PEŁNA:** pierwszy start, istotna zmiana kanonu/profilu/chronologii lub brak wiarygodnego stanu.
+- **PRZYROSTOWA:** aktualny `system_status.md`, identyfikator wersji/commita i wykaz zmian; wczytaj zmienione dokumenty oraz wymagane dla zadania. Bez wiarygodnej migawki wróć do pełnej.
+- **ZADANIOWA:** ograniczony audyt krótkiego fragmentu na podstawie niezbędnych źródeł; jawnie oznacz ograniczenia.
+Pełna lista dokumentów pozostaje w manifeście. Tryb przyrostowy **nie oznacza** korzystania z domniemanej pamięci poprzedniego czatu.
+
+**Konflikty:** najnowsza zatwierdzona decyzja autora > zatwierdzony kodeks i rejestr decyzji > centralny kanon > zatwierdzony konspekt/kartoteki > hipotezy i propozycje. Weryfikuj status oraz wersję, a nierozstrzygnięte sprzeczności zgłaszaj autorowi.
+
+## Wykonane
+- Zweryfikowano dostępne dokumenty `system_status.md`, `manifest_dokumentow.md`, `rejestr_decyzji_ai.md` oraz oryginalny `Kodeks stylistyczny Krystian.md` (2.0) w OneDrive.
+- Przygotowano pakiet dopisków do ręcznego scalenia, bez nadpisania istniejących plików.
+- Zapisano uzgodnienia dotyczące biografii Bjørna i agenta Bjørn 2.3.
+
+## Stan decyzji
+- Zatwierdzone: Bjørn 44 lata w 1975, były norweski żołnierz i specjalista polarny; agent 2.3; oryginalny kodeks 2.0 jako nadrzędne źródło stylu.
+- Niekanoniczne: wygenerowana później rekonstrukcja kodeksu.
+- Otwarte: lokalny diff i synchronizacja oryginału kodeksu; wcześniejsze otwarte kwestie fabularne pozostają otwarte.
+
+## Ryzyka i ograniczenia
+- Nie uzyskano aktualnego ZIP ani identyfikatora commita lokalnego repozytorium.
+- Nie potwierdzono, że pliki OneDrive są identyczne z lokalnymi wersjami w Obsidianie.
+- Nie zmieniono kartotek, mitologii, scen, map `.canvas` ani oryginału kodeksu.
+
+## Punkt wznowienia
+1. Wprowadź oryginalny `Kodeks stylistyczny Krystian.md` do `02_Dokumentacja` po porównaniu z lokalnymi plikami.
+2. Scal dopiski z paczki z aktualnymi dokumentami (nie nadpisuj ich w całości).
+3. Sprawdź `git diff`, następnie commit i push według własnej procedury.
+4. W kolejnej sesji wczytaj aktualny `system_status.md`, manifest, rejestr decyzji i identyfikator commita.
+
